@@ -1,0 +1,12 @@
+{
+  "_help": "hide: list OpenAlex IDs (like W1234567890) or DOIs of items to leave off the site. add: list papers that are missing, in the same shape as the example. Remove the underscore-prefixed notes if you like.",
+  "hide": [],
+  "add": [],
+  "_example_add": {
+    "title": "Title of a paper that is missing",
+    "year": 2024,
+    "authors": ["Patrick Clarke", "Daniel Rudaizky"],
+    "venue": "Journal name",
+    "doi": "10.0000/example"
+  }
+}
